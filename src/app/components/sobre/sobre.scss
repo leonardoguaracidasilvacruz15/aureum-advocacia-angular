@@ -1,0 +1,156 @@
+// ==================================================
+// CORES
+// ==================================================
+
+$preto: #151515;
+$dourado: #c6a56c;
+$marfim: #faf7f0;
+$branco: #ffffff;
+
+// ==================================================
+// SEÇÃO SOBRE
+// ==================================================
+
+.sobre {
+    width: 100%;
+    padding: 90px 8%;
+    background-color: $marfim;
+}
+
+// ==================================================
+// TÍTULO
+// ==================================================
+
+.titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo span {
+    color: #96733c;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+.titulo h2 {
+    margin: 18px 0;
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: normal;
+    color: $preto;
+}
+
+.linha {
+    width: 60px;
+    height: 2px;
+    background-color: $dourado;
+    margin: 0 auto;
+}
+
+// ==================================================
+// GRID
+// ==================================================
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+// ==================================================
+// CARDS
+// ==================================================
+
+.card {
+    background-color: $branco;
+    border: 1px solid rgba(198, 165, 108, 0.4);
+    border-radius: 6px;
+
+    padding: 45px 30px;
+    text-align: center;
+
+    transition: all 0.35s ease;
+}
+
+.card svg {
+    width: 55px;
+    height: 55px;
+    color: $dourado;
+    margin-bottom: 25px;
+}
+
+.card h3 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    color: $preto;
+
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+// ==================================================
+// ANIMAÇÃO
+// ==================================================
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: $dourado;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+// ==================================================
+// RESPONSIVIDADE
+// ==================================================
+
+@media (max-width: 768px) {
+
+    .sobre {
+        padding: 60px 5%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo h2 {
+        font-size: 32px;
+    }
+
+    .card {
+        padding: 35px 25px;
+    }
+
+    .card h3 {
+        font-size: 26px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+}
+
+// ==================================================
+// ACESSIBILIDADE
+// ==================================================
+
+@media (prefers-reduced-motion: reduce) {
+
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}

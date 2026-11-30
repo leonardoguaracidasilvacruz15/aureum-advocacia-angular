@@ -1,0 +1,235 @@
+// ==================================================
+// CORES
+// ==================================================
+
+$preto: #151515;
+$dourado: #c6a56c;
+$branco: #ffffff;
+$cinza: #bdbdbd;
+
+// ==================================================
+// FOOTER
+// ==================================================
+
+.footer {
+    width: 100%;
+    padding: 65px 8% 25px;
+
+    background-color: $preto;
+    border-top: 2px solid $dourado;
+}
+
+// ==================================================
+// GRID PRINCIPAL
+// ==================================================
+
+.conteudo {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 60px;
+
+    max-width: 1400px;
+    margin: 0 auto 50px;
+}
+
+// ==================================================
+// IDENTIDADE VISUAL
+// ==================================================
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: $dourado;
+    text-decoration: none;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.brand-name {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 5px;
+}
+
+.brand-subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: $branco;
+}
+
+.institucional p {
+    margin-top: 25px;
+}
+
+// ==================================================
+// TÍTULOS E TEXTOS
+// ==================================================
+
+.conteudo h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    color: $dourado;
+
+    margin-bottom: 25px;
+}
+
+.conteudo p,
+.conteudo address,
+.redes li {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: $cinza;
+}
+
+// ==================================================
+// LOCALIZAÇÃO
+// ==================================================
+
+.localizacao address {
+    font-style: normal;
+}
+
+// ==================================================
+// REDES SOCIAIS
+// ==================================================
+
+.redes ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    list-style: none;
+}
+
+.redes li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.redes svg {
+    width: 23px;
+    height: 23px;
+    color: $dourado;
+}
+
+// ==================================================
+// DIREITOS AUTORAIS
+// ==================================================
+
+.copyright {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(198, 165, 108, 0.3);
+
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.copyright p {
+    color: $cinza;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.copyright span {
+    display: block;
+
+    margin-top: 10px;
+    color: $dourado;
+    font-size: 13px;
+}
+
+// ==================================================
+// RESPONSIVIDADE
+// ==================================================
+
+@media (max-width: 1000px) {
+
+    .conteudo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px;
+    }
+
+    .institucional {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .footer {
+        padding: 50px 5% 25px;
+    }
+
+    .conteudo {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .brand {
+        justify-content: center;
+    }
+
+    .brand-name {
+        font-size: 25px;
+    }
+
+    .brand-subtitle {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .logo {
+        width: 35px;
+        height: 35px;
+    }
+
+    .conteudo h3 {
+        font-size: 25px;
+    }
+
+    .conteudo p,
+    .conteudo address,
+    .redes li {
+        font-size: 16px;
+    }
+
+    .redes li {
+        justify-content: center;
+    }
+
+    .copyright p {
+        font-size: 13px;
+    }
+}
+.redes li {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.redes li:hover {
+    color: $dourado;
+}
+
+.redes li:hover span {
+    text-decoration: underline;
+}

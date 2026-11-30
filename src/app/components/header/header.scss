@@ -1,0 +1,201 @@
+// ==================================================
+// CORES
+// ==================================================
+
+$preto: #151515;
+$dourado: #c6a56c;
+$branco: #ffffff;
+
+// ==================================================
+// POSICIONAMENTO DO COMPONENTE
+// ==================================================
+
+:host {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+// ==================================================
+// HEADER
+// ==================================================
+
+.header {
+    width: 100%;
+    min-height: 110px;
+    padding: 25px 5%;
+
+    background: rgba(21, 21, 21, 0.95);
+    border-bottom: 2px solid $dourado;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+// ==================================================
+// IDENTIDADE VISUAL
+// ==================================================
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: $dourado;
+    text-decoration: none;
+
+    transition: transform 0.3s ease;
+}
+
+.brand:hover {
+    transform: scale(1.03);
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.brand-name {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 5px;
+}
+
+.brand-subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: $branco;
+}
+
+// ==================================================
+// MENU DE NAVEGAÇÃO
+// ==================================================
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navigation a {
+    position: relative;
+
+    color: $branco;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+
+    padding: 10px 0;
+    transition: color 0.3s ease;
+}
+
+.navigation a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+
+    background-color: $dourado;
+    transition: width 0.3s ease;
+}
+
+.navigation a:hover {
+    color: $dourado;
+}
+
+.navigation a:hover::after {
+    width: 100%;
+}
+
+// ==================================================
+// BOTÃO DE CONTATO
+// ==================================================
+
+.contact-button {
+    padding: 18px 24px;
+
+    border: 1px solid $dourado;
+    border-radius: 4px;
+    color: $dourado;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: $dourado;
+    color: $preto;
+    box-shadow: 0 0 20px rgba(198, 165, 108, 0.25);
+}
+
+// ==================================================
+// RESPONSIVIDADE
+// ==================================================
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .navigation a {
+        font-size: 16px;
+    }
+
+    .brand-name {
+        font-size: 23px;
+    }
+
+    .brand-subtitle {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .logo {
+        width: 35px;
+        height: 35px;
+    }
+
+    .contact-button {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .header {
+        justify-content: center;
+    }
+}
